@@ -8,9 +8,10 @@ Futur développeur multi-casquettes, je me forme au développement d'application
 Je suis (entre autres) infirmier, musicien, modèle.
 
 ## Projets épinglés 
-- **inscryption** : un projet étudiant de programation orientée objet reproduisant le deck builder éponyme
-- **odysseus** : un projet étudiant de gestion de missions d'exploration spatiale, melant C#, framework .net et SQL
+- [**Asciiption**] : un projet étudiant de programmation orientée objet reproduisant en partie le deck builder Inscryption
+- **Odysseus** : un projet étudiant de gestion de missions d'exploration spatiale, melant C#, framework .net et SQL
 - **laGrandeMag** : un projet personnel de portfolio que je développe pour l'artiste plasticienne la grande Mag
+- [**Chronos-Tournoi-SAE**](https://github.com/Romain-Pampagnin/Chronos-Tournoi-SAE): un projet personnel en C#, SQlite et .NET développé sous WinForms, pour arbitrer un tournoi lors d'une LAN
 
 ## Je travaille avec
 
