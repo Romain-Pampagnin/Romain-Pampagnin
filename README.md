@@ -5,13 +5,21 @@
 
 Futur développeur multi-casquettes, je me forme au développement d'applications et j'expérimente mille et une choses.
 \
-Je suis (entre autres) infirmier, musicien, modèle.
+Je suis (entre autres) : 
+- **infirmier**, j'ai principalement travaillé aux urgences, en salle de réveil, au bloc opératoire et pour le Don du Sang
+- **musicien**, je suis chanteur et guitariste chez [Spin Off](https://www.instagram.com/spinoffrock67/), un groupe de reprises pop rock
+- **modèle**, je pose pour de la photo et pour du dessin depuis plusieurs années
+
+## Projets en cours
+- **laGrandeMag** : un projet personnel de portfolio web que je développe pour l'artiste plasticienne la grande Mag (livraison prévue pour janvier 2027)
+- **Pixel Adventure** : un projet personnel développé avec Godot pour prendre en main ce moteur de jeu. Il reprend les concepts d'un jeu de GameBoy que je n'arrive pas à retrouver et que j'ai décidé de recréer à ma sauce
+- **Projet T3** : un projet étudiant de serious game développé avec Godot, à propos de la précarité étudiante
 
 ## Projets épinglés 
-- [**Asciiption**] : un projet étudiant de programmation orientée objet reproduisant en partie le deck builder Inscryption
+- [**Asciiption**](https://github.com/Romain-Pampagnin/Asciiption) : un projet étudiant de programmation orientée objet reproduisant en partie le deck builder Inscryption
 - **Odysseus** : un projet étudiant de gestion de missions d'exploration spatiale, melant C#, framework .net et SQL
-- **laGrandeMag** : un projet personnel de portfolio que je développe pour l'artiste plasticienne la grande Mag
 - [**Chronos-Tournoi-SAE**](https://github.com/Romain-Pampagnin/Chronos-Tournoi-SAE): un projet personnel en C#, SQlite et .NET développé sous WinForms, pour arbitrer un tournoi lors d'une LAN
+- [**Ponan archipelago ferry booking**](https://github.com/Romain-Pampagnin/Ponan-archipelago-ferry-booking) : mon premier projet étudiant, un petit projet en C#, HTML, CSS et JavaScript
 
 ## Je travaille avec
 
@@ -64,27 +72,16 @@ Programmes
 
 ## Statistiques
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Romain-Pampagnin/Romain-Pampagnin/stats-output/stats.svg" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/Romain-Pampagnin/Romain-Pampagnin/languages-output/languages.svg" height="150" alt="languages graph"  />
-  <img src="https://raw.githubusercontent.com/Romain-Pampagnin/Romain-Pampagnin/activity-graph-output/activity-graph.svg" height="150" alt="activity-graph graph"  />
+<div style="display: flex; gap: 20px;">
+  <div style="flex: 1;">
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Romain-Pampagnin&hide_title=true&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=Romain-Pampagnin&hide_title=true&show_icons=true&include_all_commits=true&theme=dark_github)
+
+  </div>
+  <div style="flex: 1;">
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Romain-Pampagnin&layout=compact&hide_title=true&langs_count=4&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=Romain-Pampagnin&layout=compact&hide_title=true&langs_count=4&theme=dark_github)
+
+  </div>
 </div>
 
-
-
-
-
-<!--
-**Romain-Pampagnin/Romain-Pampagnin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
