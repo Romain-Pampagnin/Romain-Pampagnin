@@ -18,7 +18,7 @@ Je suis (entre autres) :
 
 ## Projets épinglés 
 - [**Asciiption**](https://github.com/Romain-Pampagnin/Asciiption) : un projet étudiant de programmation orientée objet reproduisant en partie le deck builder Inscryption
-- **Odysseus** : un projet étudiant de gestion de missions d'exploration spatiale, melant C#, framework .net et SQL (mise en ligne en cours)
+<!--- **Odysseus** : un projet étudiant de gestion de missions d'exploration spatiale, melant C#, framework .net et SQL (mise en ligne en cours)-->
 - [**Chronos-Tournoi-SAE**](https://github.com/Romain-Pampagnin/Chronos-Tournoi-SAE): un projet personnel en C#, SQlite et .NET développé sous WinForms, pour arbitrer un tournoi lors d'une LAN
 - [**Ponan archipelago ferry booking**](https://github.com/Romain-Pampagnin/Ponan-archipelago-ferry-booking) : mon premier projet étudiant, un petit projet en C#, HTML, CSS et JavaScript
 - [**Not Ungraceful Marks**](https://github.com/Romain-Pampagnin/Not-Ungraceful-Marks) : un projet personnel de site de consultation de notes en ligne, qui m'a servi de test pour intégrer l'usage de l'IA
