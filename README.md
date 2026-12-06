@@ -1,7 +1,8 @@
 ## Bienvenue sur mon profil Github !
-
+/*
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/Romain-Pampagnin/Romain-Pampagnin/blob/main/README.en.md)
 [![fr](https://img.shields.io/badge/lang-fr-blue.svg)](https://github.com/Romain-Pampagnin/Romain-Pampagnin/blob/main/README.md)
+*/
 
 Futur développeur multi-casquettes, je me forme au développement d'applications et j'expérimente mille et une choses.
 \
@@ -17,9 +18,10 @@ Je suis (entre autres) :
 
 ## Projets épinglés 
 - [**Asciiption**](https://github.com/Romain-Pampagnin/Asciiption) : un projet étudiant de programmation orientée objet reproduisant en partie le deck builder Inscryption
-- **Odysseus** : un projet étudiant de gestion de missions d'exploration spatiale, melant C#, framework .net et SQL
+- **Odysseus** : un projet étudiant de gestion de missions d'exploration spatiale, melant C#, framework .net et SQL (mise en ligne en cours)
 - [**Chronos-Tournoi-SAE**](https://github.com/Romain-Pampagnin/Chronos-Tournoi-SAE): un projet personnel en C#, SQlite et .NET développé sous WinForms, pour arbitrer un tournoi lors d'une LAN
 - [**Ponan archipelago ferry booking**](https://github.com/Romain-Pampagnin/Ponan-archipelago-ferry-booking) : mon premier projet étudiant, un petit projet en C#, HTML, CSS et JavaScript
+- [**Not Ungraceful Marks**](https://github.com/Romain-Pampagnin/Not-Ungraceful-Marks) : un projet personnel de site de consultation de notes en ligne, qui m'a servi de test pour intégrer l'usage de l'IA
 
 ## Je travaille avec
 
